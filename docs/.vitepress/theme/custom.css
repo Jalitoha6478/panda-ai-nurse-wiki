@@ -1,0 +1,198 @@
+:root {
+  /* 小熊猫暖阳配色体系 v2.0 (映射自 design-tokens/tokens.json) */
+  --rm-brand-primary: #ED7A24;
+  --rm-brand-primary-dark: #C85A11;
+  --rm-brand-primary-hover: #F28A40;
+  --rm-brand-primary-light: #FFEDD5;
+  --rm-brand-primary-surface: #FFF4E5;
+  --rm-brand-secondary: #F48C42;
+  --rm-gradient-warm: linear-gradient(135deg, #F28A40 0%, #F6AB4C 56%, #F9D058 100%);
+  --rm-lock-dark: #1C1512;
+  --rm-lock-card: #2B211C;
+  --rm-lock-gold: #FBD66B;
+
+  --vp-font-family-base: "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+  --vp-font-family-mono: "JetBrains Mono", "Fira Code", Consolas, monospace;
+
+  --vp-c-brand-1: #ED7A24;
+  --vp-c-brand-2: #F28A40;
+  --vp-c-brand-3: #C85A11;
+  --vp-c-brand-soft: rgba(237, 122, 36, 0.12);
+
+  --vp-c-bg: #FFF8F2;
+  --vp-c-bg-soft: #FBF1E6;
+  --vp-c-bg-alt: #FFF4E5;
+  --vp-c-bg-elv: #FFFFFF;
+
+  --vp-c-border: #F3E6D8;
+  --vp-c-divider: #F3E6D8;
+  --vp-c-gutter: #F3E6D8;
+
+  --vp-c-text-1: #1F1A17;
+  --vp-c-text-2: #6E5D52;
+  --vp-c-text-3: #8C7B70;
+
+  --vp-button-brand-bg: #ED7A24;
+  --vp-button-brand-hover-bg: #F28A40;
+  --vp-button-brand-active-bg: #C85A11;
+  --vp-button-brand-text: #FFFFFF;
+
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #C85A11 0%, #ED7A24 55%, #F6AB4C 100%);
+  --vp-home-hero-image-background-image: radial-gradient(circle, rgba(242, 138, 64, 0.28) 0%, rgba(249, 208, 88, 0.14) 52%, transparent 74%);
+  --vp-home-hero-image-filter: blur(44px);
+}
+
+html.dark {
+  --vp-c-brand-1: #F48C42;
+  --vp-c-brand-2: #F6AB4C;
+  --vp-c-brand-3: #ED7A24;
+  --vp-c-brand-soft: rgba(244, 140, 66, 0.16);
+
+  --vp-c-bg: #1C1512;
+  --vp-c-bg-soft: #261D18;
+  --vp-c-bg-alt: #2B211C;
+  --vp-c-bg-elv: #2B211C;
+
+  --vp-c-border: #3D2F27;
+  --vp-c-divider: #3D2F27;
+  --vp-c-gutter: #3D2F27;
+
+  --vp-c-text-1: #F9F2EB;
+  --vp-c-text-2: #D4C3B6;
+  --vp-c-text-3: #9E8B7E;
+
+  --vp-home-hero-name-background: linear-gradient(120deg, #F48C42 0%, #FBD66B 100%);
+}
+
+/* 顶部导航、侧边栏与卡片暖感精修 */
+.VPNavBar {
+  backdrop-filter: blur(12px);
+}
+
+.VPFeature {
+  border: 1.5px solid var(--vp-c-border) !important;
+  background: var(--vp-c-bg-elv) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 8px 24px rgba(232, 125, 42, 0.08) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease !important;
+}
+
+.VPFeature:hover {
+  transform: translateY(-2px);
+  border-color: rgba(237, 122, 36, 0.45) !important;
+  box-shadow: 0 12px 28px rgba(232, 125, 42, 0.14) !important;
+}
+
+.vp-doc h2 {
+  border-top: 1px solid var(--vp-c-divider);
+  padding-top: 24px;
+  margin-top: 40px;
+}
+
+.vp-doc table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--vp-c-border);
+}
+
+.vp-doc th {
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-1);
+  font-weight: 700;
+}
+
+.vp-doc td, .vp-doc th {
+  border: 1px solid var(--vp-c-border);
+  padding: 10px 14px;
+}
+
+/* 技术尽调模式顶部提示横幅 */
+.rm-tech-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 10px 16px;
+  margin-bottom: 20px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
+  color: #F8FAFC;
+  border: 1px solid rgba(244, 140, 66, 0.45);
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.14);
+  font-size: 13.5px;
+}
+
+.rm-tech-banner-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rm-tech-banner-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #FBD66B;
+  box-shadow: 0 0 8px #FBD66B;
+  flex-shrink: 0;
+}
+
+.rm-tech-banner-btn {
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #FBD66B;
+  font-weight: 600;
+  font-size: 12.5px;
+  border: 1px solid rgba(251, 214, 107, 0.35);
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.rm-tech-banner-btn:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+/* 首页补充卡片容器 */
+.rm-home-section {
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 24px 24px 56px;
+}
+
+@media (min-width: 640px) {
+  .rm-home-section {
+    padding: 32px 48px 64px;
+  }
+}
+
+.rm-card {
+  background: var(--vp-c-bg-elv);
+  border: 1.5px solid var(--vp-c-border);
+  border-radius: 20px;
+  padding: 22px 24px;
+  box-shadow: 0 8px 24px rgba(232, 125, 42, 0.07);
+}
+
+.rm-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 18px;
+}
+
+.rm-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.rm-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+}
